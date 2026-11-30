@@ -100,6 +100,9 @@ Small models past the standard transformer.
 | [olmputer-tiny](https://huggingface.co/jgalego/olmputer-tiny) | Model | `transformers` `safetensors` `olmo_hybrid` `text-generation` `risc-v` | olmputer-tiny is a RISC-V computer (RV32IM with the Zba extension) compiled into the weights of a stock OlmoHybridForCausalLM. Nothing is trained, because a compiler works out... |
 | [olmputer](https://huggingface.co/jgalego/olmputer) | Model | `transformers` `safetensors` `olmo_hybrid` `text-generation` `risc-v` | Olmputer is allenai/Olmo-Hybrid-Instruct-DPO-7B with a small RISC-V computer built into its weights. When OLMo calls its calc tool, the computer runs the calculation inside the... |
 | [qwenguard-demo](https://huggingface.co/spaces/jgalego/qwenguard-demo) | Space | `gradio` | Tool calls checked by the CPU inside Qwenputer |
+| [shem-my-repo](https://huggingface.co/spaces/jgalego/shem-my-repo) | Space | `docker` | Turn a checkpoint into a shem image you can pull and run |
+| [shem-registry](https://huggingface.co/spaces/jgalego/shem-registry) | Space | `docker` | Pull any Hugging Face repo with Docker, ORAS or Kubernetes |
+| [shem-replay](https://huggingface.co/spaces/jgalego/shem-replay) | Space | `docker` | Check that a model really gave that reply |
 
 ### [Proven](https://huggingface.co/collections/jgalego/proven-6abe90a134980683d512387d)
 
@@ -129,9 +132,13 @@ Models and Spaces that have not been added to a collection yet.
 
 | Item | Type | Tags | Description |
 |---|---|---|---|
+| [shem-rv32im](https://huggingface.co/jgalego/shem-rv32im) | Model | `shem` `safetensors` `riscv` `rv32im` `compiled` | An RV32IM CPU compiled into network weights: one instruction per forward pass, exact. It is the neural vCPU of shem, which runs containers and VMs inside a model's weights, and... |
+| [gemma-3-270m-it-shem](https://huggingface.co/jgalego/gemma-3-270m-it-shem) | Model | `shem` `oci` | google/gemma-3-270m-it at commit ac82b4e82054, as a shem model image: an OCI image layout, whose manifest is... |
+| [smollm2-135m-instruct-shem](https://huggingface.co/jgalego/smollm2-135m-instruct-shem) | Model | `shem` `oci` | HuggingFaceTB/SmolLM2-135M-Instruct at commit 12fd25f77366, as a shem model image: an OCI image layout, whose manifest is... |
 | [knot2vec](https://huggingface.co/jgalego/knot2vec) | Model | `pytorch` `safetensors` `knot-theory` `embeddings` `contrastive-learning` | Embeddings for knot diagrams. Two diagrams of the same knot, however tangled, should land close together; diagrams of different knots should land apart. Part of Weird2Vec,... |
 | [bridge2vec](https://huggingface.co/jgalego/bridge2vec) | Model | `pytorch` `safetensors` `contract-bridge` `double-dummy` `embeddings` | Embeddings for contract bridge hands. Two hands land close together when they take tricks alike. Part of Weird2Vec, embedding models for data nobody embeds. |
 | [orbit2vec](https://huggingface.co/jgalego/orbit2vec) | Model | `pytorch` `safetensors` `space` `satellites` `tle` | Embeddings for satellite orbit histories. Two windows of the same object, a month apart, should land close together; other objects should land apart. Part of Weird2Vec,... |
+| [football](https://huggingface.co/spaces/jgalego/football) | Space | `docker` | Beautiful data meets the beautiful game |
 | [bridge2vec-demo](https://huggingface.co/spaces/jgalego/bridge2vec-demo) | Space | `gradio` | Out-read a bridge model, then find hands that play alike |
 | [knot2vec-demo](https://huggingface.co/spaces/jgalego/knot2vec-demo) | Space | `gradio` | Tangle a knot diagram and see if Knot2Vec can still name it |
 
@@ -160,11 +167,11 @@ Older models, datasets and Spaces.
 **[@huggingface/smolagents](https://github.com/huggingface/smolagents)** — 🤗 smolagents: a barebones library for agents that think in code.<br>
 ![Stars](https://img.shields.io/github/stars/huggingface/smolagents?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/huggingface/smolagents?style=flat-square&label=%F0%9F%8D%B4) ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square)
 
-**[@highlightjs/highlight.js](https://github.com/highlightjs/highlight.js)** — JavaScript syntax highlighter with language auto-detection and zero dependencies.<br>
-![Stars](https://img.shields.io/github/stars/highlightjs/highlight.js?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/highlightjs/highlight.js?style=flat-square&label=%F0%9F%8D%B4) ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square)
-
 **[@bendlang/bend](https://github.com/bendlang/bend)** — Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh<br>
 ![Stars](https://img.shields.io/github/stars/bendlang/bend?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/bendlang/bend?style=flat-square&label=%F0%9F%8D%B4) ![TypeScript](https://img.shields.io/badge/-TypeScript-2b7489?style=flat-square)
+
+**[@highlightjs/highlight.js](https://github.com/highlightjs/highlight.js)** — JavaScript syntax highlighter with language auto-detection and zero dependencies.<br>
+![Stars](https://img.shields.io/github/stars/highlightjs/highlight.js?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/highlightjs/highlight.js?style=flat-square&label=%F0%9F%8D%B4) ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square)
 
 **[@SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent)** — SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] <br>
 ![Stars](https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/SWE-agent/SWE-agent?style=flat-square&label=%F0%9F%8D%B4) ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square)
@@ -187,7 +194,7 @@ Older models, datasets and Spaces.
 ## 🏗️ Personal Projects
 
 **[@JGalego/awesome-safety-critical-ai](https://github.com/JGalego/awesome-safety-critical-ai)** — When the stakes are high, intelligence is only half the equation - reliability is the other ⚠️<br>
-![Stars](https://img.shields.io/github/stars/JGalego/awesome-safety-critical-ai?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/JGalego/awesome-safety-critical-ai?style=flat-square&label=%F0%9F%8D%B4) ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square)
+![Stars](https://img.shields.io/github/stars/JGalego/awesome-safety-critical-ai?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/JGalego/awesome-safety-critical-ai?style=flat-square&label=%F0%9F%8D%B4) ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square)
 
 **[@JGalego/RunNX](https://github.com/JGalego/RunNX)** — Fast, fearless, and fully verifiable ONNX runtime in Rust 🚀⚡🦀 <br>
 ![Stars](https://img.shields.io/github/stars/JGalego/RunNX?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/JGalego/RunNX?style=flat-square&label=%F0%9F%8D%B4) ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square)
@@ -198,9 +205,9 @@ Older models, datasets and Spaces.
 **[@JGalego/RAGmap](https://github.com/JGalego/RAGmap)** — A simple Streamlit application to visualize document chunks and queries in embedding space 🗺️🔍<br>
 ![Stars](https://img.shields.io/github/stars/JGalego/RAGmap?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/JGalego/RAGmap?style=flat-square&label=%F0%9F%8D%B4) ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square)
 
+**[@JGalego/awesome-vericoding](https://github.com/JGalego/awesome-vericoding)** — Proof or it didn't ship! ✅ A curated list of resources for formally verified code, written by people and by AI.<br>
+![Stars](https://img.shields.io/github/stars/JGalego/awesome-vericoding?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/JGalego/awesome-vericoding?style=flat-square&label=%F0%9F%8D%B4) ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square)
+
 **[@JGalego/Hack-GraphRAG](https://github.com/JGalego/Hack-GraphRAG)** — Learn how to run GraphRAG pipelines backed by Amazon Bedrock using LiteLLM proxy 🌄<br>
 ![Stars](https://img.shields.io/github/stars/JGalego/Hack-GraphRAG?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/JGalego/Hack-GraphRAG?style=flat-square&label=%F0%9F%8D%B4)
-
-**[@JGalego/deploy-langserve-aws](https://github.com/JGalego/deploy-langserve-aws)** — Learn how to deploy 🦜🔗 LangChain applications with 🦜️🏓 LangServe in minutes on Amazon ECS and AWS Fargate using AWS Copilot.<br>
-![Stars](https://img.shields.io/github/stars/JGalego/deploy-langserve-aws?style=flat-square&label=%E2%AD%90) ![Forks](https://img.shields.io/github/forks/JGalego/deploy-langserve-aws?style=flat-square&label=%F0%9F%8D%B4) ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square)
 
