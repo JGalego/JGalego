@@ -112,6 +112,7 @@ Small models whose output is checked by a compiler, prover or model checker.
 |---|---|---|---|
 | [ada-coder-qwen2.5-1.5b](https://huggingface.co/jgalego/ada-coder-qwen2.5-1.5b) | Model | `transformers` `safetensors` `qwen2` `text-generation` `ada` | Qwen/Qwen2.5-Coder-1.5B-Instruct fine-tuned with LoRA to write Ada 2022 and SPARK code from a task description, spec or signature. |
 | [ada-coder-qwen2.5-7b](https://huggingface.co/jgalego/ada-coder-qwen2.5-7b) | Model | `transformers` `safetensors` `qwen2` `text-generation` `ada` | Qwen/Qwen2.5-Coder-7B-Instruct fine-tuned with LoRA to write Ada 2022 and SPARK code from a task description, spec or signature. |
+| [hilbert-prover-8b](https://huggingface.co/jgalego/hilbert-prover-8b) | Model | `transformers` `safetensors` `qwen3` `text-generation` `lean4` | A Lean 4 prover for theorems in Physlib and CSLib, fine-tuned from Goedel-LM/Goedel-Prover-V2-8B. The base model was trained on competition maths with Lean 4.9; this one was... |
 
 ### [Mayday](https://huggingface.co/collections/jgalego/mayday-6abe8d5db003d4dba76e7818)
 
